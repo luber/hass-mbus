@@ -1,0 +1,25 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Device is already configured"
+        },
+        "error": {
+          "invalid_primary_address": "Please enter a valid primary address between 1 and 255.",
+          "invalid_update_interval": "Update interval must be between 60 and 3600 seconds.",
+          "cannot_connect": "Cannot connect to the serial port.",
+          "unknown": "An unknown error occurred."
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "serial_port": "Serial Port",
+                    "baudrate": "Baudrate",
+                    "update_interval": "Update Interval (seconds)",
+                    "primary_address": "Primary Address"
+                },
+                "description": "Set up MBus Serial Gateway",
+                "title": "MBus Serial Gateway Configuration"
+            }
+        }
+    }
+}
